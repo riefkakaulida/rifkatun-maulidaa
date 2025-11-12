@@ -1,0 +1,5 @@
+- [x] Fix constructors in all widgets to include Key? key
+- [x] Make HomePage and PesertaPage const
+- [x] Create MainScreen widget with BottomNav
+- [x] Update main.dart for navigation flow
+- [x] Test the app
